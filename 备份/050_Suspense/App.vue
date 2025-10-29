@@ -1,6 +1,7 @@
 <template>
   <div class="app">
     <h2>我是App组件</h2>
+    <!-- 当子组件发送异步请求时，卡住了，但页面上要显示内容时使用 -->
     <Suspense>
       <template v-slot:default>
         <Child />

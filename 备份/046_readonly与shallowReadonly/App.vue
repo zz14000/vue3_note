@@ -16,7 +16,7 @@
 	import { ref,reactive,readonly,shallowReadonly } from "vue";
 
 	let sum1 = ref(0)
-	let sum2 = readonly(sum1)
+	let sum2 = readonly(sum1)		//对数据的保护，sum2是对sum1的备份，只有sum1能改，sum2不能直接改，但如果sum1修改了，sum2也会跟着改（sum2是由sum1定义的）
 	let car1 = reactive({
 		brand:'奔驰',
 		options:{

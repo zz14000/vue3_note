@@ -3,6 +3,8 @@
     <h3>父组件</h3>
     <div class="content">
       <Category>
+        <!-- 具名插槽就是插槽加上名字 -->
+         <!-- v-slot:s2 指定把内容放进哪个插槽，注意此属性只能加在组件便签或template标签上 -->
         <template v-slot:s2>
           <ul>
             <li v-for="g in games" :key="g.id">{{ g.name }}</li>
@@ -23,6 +25,7 @@
       </Category>
 
       <Category>
+        <!-- # 语法糖，效果与v-slot:一致 -->
         <template #s2>
           <video video :src="videoUrl" controls></video>
         </template>

@@ -3,6 +3,7 @@
     <Header/>
     <!-- 导航区 -->
     <div class="navigate">
+      <!-- 加上replace属性，进行页面跳转时，当前页面不会保存入栈，不能通过前进后退操作了（没留下浏览记录） -->
       <RouterLink replace to="/home" active-class="active">首页</RouterLink>
       <RouterLink replace :to="{name:'xinwen'}" active-class="active">新闻</RouterLink>
       <RouterLink replace :to="{path:'/about'}" active-class="active">关于</RouterLink>

@@ -8,6 +8,7 @@
   import {onMounted} from 'vue'
   import {useRouter} from 'vue-router'
 
+  //注意此时调用的是useRouter，获得的是【路由器】，不是一个路由
   const router = useRouter()
 
   /* onMounted(()=>{

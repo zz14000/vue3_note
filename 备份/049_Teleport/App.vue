@@ -16,12 +16,13 @@ import Modal from "./Modal.vue";
 
 <style>
 .outer {
-  background-color: #ddd;
+  background-color: #dddbdb;
   border-radius: 10px;
   padding: 5px;
   box-shadow: 0 0 10px;
   width: 400px;
   height: 400px;
+  /* 滤镜，加了会使得fixed定位失效 */
   filter: saturate(200%);
 }
 

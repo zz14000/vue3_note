@@ -15,6 +15,10 @@
 </template>
 
 <script lang="ts" setup name="App">
+/**
+ * history模式：url美观，需要服务端进行路径配置
+ * hash模式：url中带有#，不需要服务端配置路径，兼容性好，但在seo优化方面较差
+ */
   import {RouterView,RouterLink} from 'vue-router'
   import Header from './components/Header.vue'
 

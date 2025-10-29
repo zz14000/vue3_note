@@ -11,3 +11,6 @@ const app = createApp(App)
 app.use(router)
 // 挂载整个应用到app容器中
 app.mount('#app')
+
+//路由就是一组key-value的对应关系
+//多个路由，需要路由器的管理

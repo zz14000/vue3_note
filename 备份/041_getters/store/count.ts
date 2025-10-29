@@ -19,6 +19,7 @@ export const useCountStore = defineStore('count',{
       address:'宏福科技园'
     }
   },
+  //两种数据加工方式，this.或state,
   getters:{
     bigSum:state => state.sum * 10,
     upperSchool():string{

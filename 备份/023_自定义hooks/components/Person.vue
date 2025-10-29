@@ -14,9 +14,11 @@
 </template>
 
 <script lang="ts" setup name="Person">
+//引入，取值，智能对应容器里的位置
 import useSum from '@/hooks/useSum'
 import useDog from '@/hooks/useDog'
 
+//取useSum,useDog文件暴露出来的东西
 const { sum, add, bigSum } = useSum()
 const { dogList, getDog } = useDog()
 </script>

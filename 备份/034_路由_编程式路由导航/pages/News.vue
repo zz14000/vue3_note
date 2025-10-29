@@ -3,6 +3,7 @@
     <!-- 导航区 -->
     <ul>
       <li v-for="news in newsList" :key="news.id">
+        <!-- 通过news传参 -->
         <button @click="showNewsDetail(news)">查看新闻</button>
         <RouterLink 
           :to="{
@@ -38,6 +39,7 @@
 
   const router = useRouter()
 
+  //定义news接口
   interface NewsInter {
     id:string,
     title:string,
@@ -45,6 +47,7 @@
   }
 
   function showNewsDetail(news:NewsInter){
+    //RouterLink中的to咋写，此处就咋写，push留下记录的跳转，replace不留下记录跳转
     router.replace({
       name:'xiang',
       query:{

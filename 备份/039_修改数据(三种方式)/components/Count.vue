@@ -24,16 +24,17 @@
   // 方法
   function add(){
     // 第一种修改方式
+    //符合直觉的修改方式，拿到数据了直接修改
     // countStore.sum += 1
 
-    // 第二种修改方式
+    // 第二种修改方式，批量修改，适合数据多时使用
     /* countStore.$patch({
       sum:888,
       school:'尚硅谷',
       address:'北京'
     }) */
 
-    // 第三种修改方式
+    // 第三种修改方式，调用对应store文件中自定义的方法
     countStore.increment(n.value)
 
   }

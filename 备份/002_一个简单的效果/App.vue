@@ -1,7 +1,7 @@
 <template>
   <div class="app">
     <h1>你好啊！</h1>
-    <Person/>
+    <Person/>   <!--使用person组件-->
   </div>
 </template>
 
@@ -9,7 +9,7 @@
   import Person from './components/Person.vue'
 
   export default {
-    name:'App', //组件名
+    name:'App', //组件名,对外暴露自己
     components:{Person} //注册组件
   }
 </script>

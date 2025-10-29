@@ -18,6 +18,8 @@
 <script setup lang="ts" name="App">
 import { ref, reactive, shallowRef, shallowReactive } from 'vue'
 
+//shallowRef只能修改浅层次的数据（一层），person.value.name就修改不了，整个修改person.value可以
+//shallowRef和shallowRef都是浅层次的响应式，如果做整体修改或浅层次修改，可以使用他俩，节约内存
 let sum = shallowRef(0)
 let person = shallowRef({
 	name: '张三',

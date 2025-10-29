@@ -23,8 +23,8 @@ import {nanoid} from 'nanoid'
  */
 
 import {reactive} from 'vue'
-export const useTalkStore = defineStore('talk',()=>{
-  // talkList就是state
+export const useTalkStore = defineStore('talk',()=>{        //组合式写法，不能使用this了
+  // talkList就是选项式的state()
   const talkList = reactive(
     JSON.parse(localStorage.getItem('talkList') as string) || []
   )
@@ -36,7 +36,9 @@ export const useTalkStore = defineStore('talk',()=>{
     // 把请求回来的字符串，包装成一个对象
     let obj = {id:nanoid(),title}
     // 放到数组中
-    talkList.unshift(obj)
+    talkList.unshift(obj) 
   }
+
+  //选用组合式，需要有返回值！！！！！！
   return {talkList,getATalk}
 })

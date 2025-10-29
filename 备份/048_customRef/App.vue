@@ -15,7 +15,7 @@ import useMsgRef from './useMsgRef'
 // 使用Vue提供的默认ref定义响应式数据，数据一变，页面就更新
 // let msg = ref('你好')
 
-// 使用useMsgRef来定义一个响应式数据且有延迟效果
+// 使用useMsgRef来定义一个响应式数据且有延迟效果，使用hooks封装
 let { msg } = useMsgRef('你好', 2000)
 
 </script>

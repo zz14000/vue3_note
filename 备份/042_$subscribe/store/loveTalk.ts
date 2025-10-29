@@ -16,6 +16,7 @@ export const useTalkStore = defineStore('talk', {
   // 真正存储数据的地方
   state() {
     return {
+      //直接从localStorage获取的数据为字符串，需要JSON解析
       talkList: JSON.parse(localStorage.getItem('talkList') as string) || []  //避免是null无法调用unshift
     }
   }

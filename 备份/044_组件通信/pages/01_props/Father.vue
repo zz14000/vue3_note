@@ -2,8 +2,11 @@
   <div class="father">
     <h3>父组件</h3>
 		<h4>汽车：{{ car }}</h4>
+		<!-- v-show值为非空时显示此标签 -->
 		<h4 v-show="toy">子给的玩具：{{ toy }}</h4>
 		<Child :car="car" :sendToy="getToy"/>
+		<!-- 父传子，直接传递， 子使用defineProps接收后，可直接使用-->
+		 <!-- 子传父，父需要先向子传递一个函数，子使用defineProps接收此函数，在容器中调用它后，返回数据给父 -->
   </div>
 </template>
 

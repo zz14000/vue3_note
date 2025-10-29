@@ -32,7 +32,7 @@ function changePerson() {
   watch的第二个参数是：监视的回调
   watch的第三个参数是：配置对象（deep、immediate等等.....） 
 */
-watch(person, (newValue, oldValue) => {
+watch(person, (newValue, oldValue) => {       //若只修改person中的属性，不是整个修改，newValue, oldValue是同一个值（地址没变）
   console.log('person变化了', newValue, oldValue)
 }, { deep: true })
 

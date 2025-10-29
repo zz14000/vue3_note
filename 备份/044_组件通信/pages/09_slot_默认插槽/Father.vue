@@ -2,6 +2,7 @@
   <div class="father">
     <h3>父组件</h3>
     <div class="content">
+      <!-- 默认插槽，只是加了一个<slot>标签，把组件单标签换为了双标签，在标签对中写了内容 -->
       <Category title="热门游戏列表">
         <ul>
           <li v-for="g in games" :key="g.id">{{ g.name }}</li>

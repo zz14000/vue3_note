@@ -19,7 +19,8 @@ export default {
   beforeCreate() {
     console.log('beforeCreate')
   },
-  //原始vue2写法：可以通过this读取到setup的数据，反之不能
+  //原始vue2写法：可以通过this读取到setup的数据，反之不能!!!!!!！！！！！
+  //解析setup在解析data之前，可以在data中通过this.name取得setup中定义的数据
   data() {
     return {
       a: 100,

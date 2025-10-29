@@ -26,10 +26,12 @@ let games = ref([
 ])
 let obj = reactive({ x: 999 })
 
+//对于使用ref的对象，其底层还是使用的reactive，浏览器控制台点开car，在点开value，可以发现是一个proxy(与reactive操作后的一样)
 console.log(car)
 console.log(obj)
 
 // 方法
+//ref定义的对象，需要.value才能去修改数据
 function changePrice() {
   car.value.price += 10
   console.log(car.value.price)

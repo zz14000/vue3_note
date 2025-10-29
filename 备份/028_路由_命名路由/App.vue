@@ -4,6 +4,11 @@
     <!-- 导航区 -->
     <div class="navigate">
       <RouterLink to="/home" active-class="active">首页</RouterLink>
+      <!-- 
+        to的对象式写法
+          1.通过名字跳转 {name:'xinwen'}
+          2.通过路径跳转 {path:'/about'}
+      -->
       <RouterLink :to="{name:'xinwen'}" active-class="active">新闻</RouterLink>
       <RouterLink :to="{path:'/about'}" active-class="active">关于</RouterLink>
     </div>

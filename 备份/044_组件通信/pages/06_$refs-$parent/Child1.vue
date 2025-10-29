@@ -3,6 +3,7 @@
     <h3>子组件1</h3>
 		<h4>玩具：{{ toy }}</h4>
 		<h4>书籍：{{ book }} 本</h4>
+		<!-- ($parent)获取父组件数据 -->
 		<button @click="minusHouse($parent)">干掉父亲的一套房产</button>
   </div>
 </template>

@@ -5,6 +5,12 @@
 		<button @click="changeToy">修改Child1的玩具</button>
 		<button @click="changeComputer">修改Child2的电脑</button>
 		<button @click="getAllChild($refs)">让所有孩子的书变多</button>
+		<!-- 
+			ref属性用于为组件或 DOM 元素创建一个引用标识 。
+		 	通过这个标识，父组件可以直接访问子组件的实例（或 DOM 元素本身），
+			从而实现对其属性、方法的操作，但需要子组件主动暴露属性
+			ref 更适合用于需要 “父组件主动控制子组件” 的场景（如弹窗的显示 / 隐藏、表单重置等）是直接控制子组件，耦合性高
+		-->
 		<Child1 ref="c1"/>
 		<Child2 ref="c2"/>
 	</div>
@@ -40,7 +46,7 @@
 	function changeComputer(){
 		c2.value.computer = '华为'
 	}
-	function getAllChild(refs:{[key:string]:any}){
+	function getAllChild(refs:{[key:string]:any}){		//也可简写为key:any
 		console.log(refs)
 		for (let key in refs){
 			refs[key].book += 3

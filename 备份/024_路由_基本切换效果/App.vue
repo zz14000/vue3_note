@@ -3,12 +3,18 @@
     <h2 class="title">Vue路由测试</h2>
     <!-- 导航区 -->
     <div class="navigate">
+      <!-- 
+          本质上，RouterLink就是一个组件，其作用和a标签类似，进行跳转的，在页面中渲染为<a>标签
+          to的值为要跳转的路径，值router文件夹下的index.ts中规定
+          active-class：选中此组件时，所使用的修饰器
+      -->
       <RouterLink to="/home" active-class="xiaozhupeiqi">首页</RouterLink>
       <RouterLink to="/news" active-class="xiaozhupeiqi">新闻</RouterLink>
       <RouterLink to="/about" active-class="xiaozhupeiqi">关于</RouterLink>
     </div>
     <!-- 展示区 -->
     <div class="main-content">
+      <!-- 占位符，告诉vue-router根据路径找到对应的组件后，组件展示在哪里 -->
       <RouterView></RouterView>
     </div>
   </div>

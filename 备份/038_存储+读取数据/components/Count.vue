@@ -15,12 +15,16 @@
   import { ref,reactive } from "vue";
   import {useCountStore} from '@/store/count'
 
+  //setup语法糖，自动暴露，可直接在插值语法中使用
+  //只有调用了useCountStore()，对应的pinia才会使用
   const countStore = useCountStore()
 
   // 以下两种方式都可以拿到state中的数据
+  
   // console.log('@@@',countStore.sum)
   // console.log('@@@',countStore.$state.sum)
 
+  //对于外层有reactive包裹的ref型数据，取值时可以不用.value了！！！！！！  上文原理
 /*   let obj = reactive({
     a:1,
     b:2,

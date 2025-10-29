@@ -13,6 +13,6 @@ let ren = ref()
 
 function showLog() {
   // console.log(title2.value)
-  console.log(ren.value)
+  console.log(ren.value)    //拿到的为组件实例，但数据被保护起来了，只能看到它暴露的部分
 }
 </script>

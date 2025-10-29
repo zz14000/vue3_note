@@ -17,6 +17,7 @@ export default {
 </script> -->
 
 <!-- 如果想在setup里面同时命名组件名称，需要下载插件 -->
+ <!--安装此插件命令: npm i vite-plugin-vue-setup-extend -D  下载完成后需要修改vite.config.ts，引入并使用-->
 <script lang="ts" setup name="Person">
 let name = '张三'
 let age = 18

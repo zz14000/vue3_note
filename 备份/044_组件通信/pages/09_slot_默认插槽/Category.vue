@@ -1,6 +1,7 @@
 <template>
   <div class="category">
     <h2>{{title}}</h2>
+    <!-- 给组件标签中的内容占位用的 -->
     <slot>默认内容</slot>
   </div>
 </template>

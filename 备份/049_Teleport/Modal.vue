@@ -1,5 +1,6 @@
 <template>
   <button @click="isShow = true">展示弹窗</button>
+  <!-- teleport只是把结构渲染到了to的位置，本质上还是在原位置 -->
   <teleport to='body'>
     <div
       class="modal"

@@ -3,6 +3,7 @@
     <!-- 导航区 -->
     <ul>
       <li v-for="news in newsList" :key="news.id">
+        <!-- to的值不能只写detail，要带上它的一级路由news，不然找不到 -->
         <RouterLink to="/news/detail">{{news.title}}</RouterLink>
       </li>
     </ul>

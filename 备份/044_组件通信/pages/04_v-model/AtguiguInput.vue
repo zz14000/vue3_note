@@ -1,4 +1,9 @@
 <template>
+  <!-- UI组件库底层做法 -->
+  <!-- 
+      :value="ming"数据绑定到页面上 
+      @input="emit('update:ming',(<HTMLInputElement>$event.target).value)页面对数据的绑定，此时的$event为DOM元素，可以.target
+   -->
   <input 
     type="text" 
     :value="ming"

@@ -28,12 +28,12 @@ function changeCar() {
   // car = {brand:'奥拓',price:1} //这么写页面不更新的
   // car = reactive({brand:'奥拓',price:1}) //这么写页面不更新的
 
-  // 下面这个写法页面可以更新(覆盖追加到原对象里面)
+  // 下面这个写法页面可以更新(覆盖追加到原对象里面)，只有这么写才能整体修改
   Object.assign(car, { brand: '奥拓', price: 1 })
 }
 function changeSum() {
   // sum = ref(9) //这么写页面不更新的
-  sum.value += 1
+  sum.value +=1;
 }
 
 </script>
@@ -54,3 +54,10 @@ li {
   font-size: 20px;
 }
 </style>
+
+<!--
+    基础类型响应式，必须使用ref
+    响应式对象
+      层级不深：ref,reactive都行
+      层级较深：reactive
+-->

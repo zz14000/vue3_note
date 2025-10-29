@@ -14,6 +14,7 @@
 	import mockjs from 'mockjs'
 
 	/* toRaw */
+	//把响应式数据传递给非vue的库或外部系统时，使用toRow，不希望页面更新
 	let person = reactive({
 		name:'tony',
 		age:18

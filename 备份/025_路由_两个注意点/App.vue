@@ -15,6 +15,10 @@
 </template>
 
 <script lang="ts" setup name="App">
+/**
+ * 一般组件在使用时，需要程序员自己写使用标签，如此页面中的header组件，放在components文件夹中
+ * 路由组件在使用时，由规则渲染出来，如Home,About,News组件，放在pages/views文件夹中
+ */
   import {RouterView,RouterLink} from 'vue-router'
   import Header from './components/Header.vue'
 

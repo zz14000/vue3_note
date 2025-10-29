@@ -33,7 +33,7 @@ function changeHeight() {
   }
 }) */
 
-// 监视 -- watchEffect实现
+// 监视 -- watchEffect实现  不必指明要监视哪些数据，减少了代码量，根据你写的逻辑进行动态监视
 watchEffect(() => {
   if (temp.value >= 60 || height.value >= 80) {
     console.log('给服务器发请求')

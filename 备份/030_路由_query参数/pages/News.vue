@@ -4,12 +4,14 @@
     <ul>
       <li v-for="news in newsList" :key="news.id">
         <!-- 第一种写法 -->
+         <!-- to的值内加反引号``，模板字符串，可以动态识别路径和参数了 -->
         <!-- <RouterLink :to="`/news/detail?id=${news.id}&title=${news.title}&content=${news.content}`">{{news.title}}</RouterLink> -->
 
         <!-- 第二种写法 -->
         <RouterLink 
           :to="{
             name:'xiang',
+            //也可以写 path: /news/details
             query:{
               id:news.id,
               title:news.title,

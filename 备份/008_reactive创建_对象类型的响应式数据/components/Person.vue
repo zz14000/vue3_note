@@ -5,6 +5,11 @@
     <br>
     <h2>游戏列表：</h2>
     <ul>
+      <!-- 
+          v-for 循环语法 
+          g in games  g为循环下标，games为数据集合
+          :key="g.id" 完整写法为v-bind:key="g.id" 指定唯一标识 
+      -->
       <li
         v-for="g in games"
         :key="g.id"
@@ -21,12 +26,14 @@
 import { reactive } from 'vue'
 
 // 数据
-let car = reactive({ brand: '奔驰', price: 100 })
+let car = reactive({ brand: '奔驰', price: 100 })   //car已变为响应式对象
 let games = reactive([
   { id: 'aysdytfsatr01', name: '王者荣耀' },
   { id: 'aysdytfsatr02', name: '原神' },
   { id: 'aysdytfsatr03', name: '三国志' }
 ])
+
+//不管数据藏的有多深，只要使用了reactive，就可以转换为响应式
 let obj = reactive({
   a: {
     b: {

@@ -11,7 +11,7 @@
 <script lang="ts">
   export default {
     name:'Person',
-    beforeCreate(){
+    beforeCreate(){     //生命周期函数，来说明setup执行时机比创建前还早
       console.log('beforeCreate')
     },
     setup(){

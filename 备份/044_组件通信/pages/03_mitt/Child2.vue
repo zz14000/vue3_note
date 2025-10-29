@@ -13,6 +13,7 @@
 	let computer = ref('联想')
 	let toy = ref('')
 
+	//接收方，绑定事件，得到数据
 	// 给emitter绑定send-toy事件
 	emitter.on('send-toy',(value:any)=>{
 		toy.value = value

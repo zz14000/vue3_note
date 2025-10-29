@@ -3,6 +3,9 @@
     <h3>父组件</h3>
     <div class="content">
       <Game>
+        <!-- 
+            作用域插槽：数据在子组件中，子组件通过slot标签的自定义属性传递参数给父组件，父通过v-slot=“”接收所有参数，之后通过.就可以直接使用
+        -->
         <template v-slot="params">
           <ul>
             <li v-for="y in params.youxi" :key="y.id">

@@ -2,6 +2,7 @@
   <div class="child1">
     <h3>子组件1</h3>
 		<h4>玩具：{{ toy }}</h4>
+		<!-- 发送方触发事件，发送数据 -->
 		<button @click="emitter.emit('send-toy',toy)">玩具给弟弟</button>
   </div>
 </template>

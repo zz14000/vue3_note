@@ -24,7 +24,9 @@ const router = createRouter({
       children:[
         {
           name:'xiang',
-          path:'detail/:id/:title/:content?',
+          //占位符，不然传参时，vue会把参数当作路径进行解析，然后报错找不到路径
+          //content后面加?,表示此参数非必需，有就传，没有也不报错
+          path:'detail/:id/:title/:content?',   
           component:Detail
         }
       ]

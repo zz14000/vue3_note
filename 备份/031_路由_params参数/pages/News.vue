@@ -9,6 +9,8 @@
         <!-- 第二种写法 -->
         <RouterLink 
           :to="{
+            //使用params进行传参时，vue不认可path，要使用name
+            //同时子路由要预先写占位符，名字与下面的参数名保持一致
             name:'xiang',
             params:{
               id:news.id,

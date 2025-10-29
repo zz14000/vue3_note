@@ -21,6 +21,7 @@ const router = createRouter({
       name:'xinwen',
       path:'/news',
       component:News,
+      //嵌套路由
       children:[
         {
           path:'detail',

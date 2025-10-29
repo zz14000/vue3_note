@@ -7,6 +7,7 @@
 <script lang="ts" setup name="Person">
 import { type PersonInter, type Persons } from '@/types'
 
+//相当于实例化对象，定义了一个变量名为person，规范为PersonInter
 // let person:PersonInter = {id:'asyud7asfd01',name:'张三',age:60}
 
 let personList1: Array<PersonInter> = [

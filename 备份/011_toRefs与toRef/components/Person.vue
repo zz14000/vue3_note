@@ -18,6 +18,7 @@
 
   // 使用toRefs从person这个响应式对象中，解构出name、age，且name和age依然是响应式的
   // name和age的值是ref类型，其value值指向的是person.name和person.age
+  //如果不加toRefs，解构出的name,age为普通变量，修改值后页面无变化
   let {name,age} = toRefs(person)
   let nl = toRef(person,'age')
   

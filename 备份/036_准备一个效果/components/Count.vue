@@ -1,6 +1,7 @@
 <template>
   <div class="count">
     <h2>当前求和为：{{ sum }}</h2>
+    <!-- v-model.number把接收到的数据尽可能转换为数字 -->
     <select v-model.number="n">
       <option value="1">1</option>
       <option value="2">2</option>
